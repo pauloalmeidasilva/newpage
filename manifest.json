@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Meu Espaço",
+  "version": "1.0.0",
+  "description": "Uma nova guia produtiva com pesquisa, Pomodoro, tarefas e Google Agenda.",
+  "permissions": [
+    "alarms",
+    "identity",
+    "notifications",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.googleapis.com/*",
+    "https://images.unsplash.com/*"
+  ],
+  "oauth2": {
+    "client_id": "1014708216028-o9fpv05be7fj1ng8lmv16oln025ofjt6.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/calendar.readonly"
+    ]
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "background": {
+    "service_worker": "js/background.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
